@@ -68,8 +68,11 @@
     };
     casks = [
       "wezterm"
+      "buzz" # offline Whisper transcription (github.com/chidiwilliams/buzz)
+      "orbstack" # Docker and Kubernetes engine, lighter than Docker Desktop
     ];
-    brews = [ ];
+    taps = [ "dagger/tap" ];
+    brews = [ "dagger/tap/dagger" ]; # not in nixpkgs; pipeline that runs the same locally and in CI
   };
 
   # Fonts (WezTerm bundles JetBrains Mono, but this makes it available everywhere).
