@@ -46,7 +46,7 @@
     };
     trackpad = {
       Clicking = true;                          # tap-to-click (trackpad)
-      TrackpadThreeFingerDrag = true;
+      TrackpadThreeFingerDrag = false;        # off so 3-finger swipes switch Spaces/apps
     };
     screencapture.location = "~/Screenshots";
     loginwindow.GuestEnabled = false;

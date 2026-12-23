@@ -21,3 +21,6 @@ scratch/
 node_modules/
 .venv/
 __pycache__/
+
+# nix build output (darwin-rebuild build)
+result
